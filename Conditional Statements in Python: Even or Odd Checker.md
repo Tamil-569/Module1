@@ -24,7 +24,8 @@ else:
 
 ## Output
 
-![Output](./outputs/even_or_odd.png)
+<img width="358" height="79" alt="image" src="https://github.com/user-attachments/assets/64d6c027-a417-4cb4-b650-eb0d5af0ec5f" />
+
 
 ## Result
 

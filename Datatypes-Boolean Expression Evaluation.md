@@ -29,8 +29,7 @@ print("d:", d)
 ```
 
 ## Output
-
-![Output](./outputs/boolean_expression.png)
+<img width="243" height="156" alt="image" src="https://github.com/user-attachments/assets/a1d2a953-fd0f-4956-b0c2-52576fa654ef" />
 
 ## Result
 

@@ -12,7 +12,8 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-```
+
+```python
 a = int(input("Enter a number: "))
 
 if a % 2 == 0:
@@ -22,8 +23,9 @@ else:
 ```
 
 ## Output
-<img width="202" height="70" alt="image" src="https://github.com/user-attachments/assets/072da741-da73-46ff-bd58-d0dacfdd8cd0" />
 
+![Output](./outputs/even_or_odd.png)
 
 ## Result
-Thus, the Python program to check whether a given number is even or odd using if...else statements was executed successfully.
+
+Thus, the Python program to check whether a given number is even or odd using `if...else` statements was executed successfully and the output was verified.
